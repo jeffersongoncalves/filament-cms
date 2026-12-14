@@ -18,7 +18,6 @@ use Filament\Widgets\WidgetsServiceProvider;
 use Livewire\LivewireServiceProvider;
 use Livewire\Mechanisms\DataStore;
 use Orchestra\Testbench\TestCase;
-use RyanChandler\BladeCaptureDirective\BladeCaptureDirectiveServiceProvider;
 
 /**
  * Shared Filament test-harness helpers for the CMS module packages. Mix this
@@ -59,7 +58,6 @@ trait InteractsWithCmsFilament
             LivewireServiceProvider::class,
             BladeIconsServiceProvider::class,
             BladeHeroiconsServiceProvider::class,
-            BladeCaptureDirectiveServiceProvider::class,
             SupportServiceProvider::class,
             FilamentServiceProvider::class,
             FormsServiceProvider::class,
