@@ -37,7 +37,7 @@ it('can create a menu item', function () {
             'url' => '/about',
             'target' => '_self',
         ])
-        ->assertHasNoTableActionErrors();
+        ->assertHasNoFormErrors();
 
     expect($menu->items()->count())->toBe(1);
 });

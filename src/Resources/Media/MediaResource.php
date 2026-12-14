@@ -7,6 +7,7 @@ use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Table;
+use Illuminate\Auth\Access\Response;
 use JeffersonGoncalves\FilamentCms\FilamentCmsPlugin;
 use JeffersonGoncalves\FilamentCms\Resources\Media\Pages\EditMedia;
 use JeffersonGoncalves\FilamentCms\Resources\Media\Pages\ListMedia;
@@ -36,9 +37,9 @@ class MediaResource extends Resource
         }
     }
 
-    public static function canCreate(): bool
+    public static function getCreateAuthorizationResponse(): Response
     {
-        return false;
+        return Response::deny();
     }
 
     public static function form(Schema $schema): Schema
